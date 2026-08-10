@@ -1,0 +1,17 @@
+# 二进制与敏感文件
+new-api.bin
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 日志
+*.log
+
+# 凭据（不提交 API Key / 密码）
+*.key
+*_creds*
+.env
+.env.*
+scripts/creds.py
+scripts/creds.env
